@@ -50,6 +50,9 @@ server.
 - [**math**](https://github.com/go-tex/math) — pure-Go TeX math-mode typesetter
   (fractions, radicals, matrices, big operators, in-math font switches, named
   operators, `\operatorname`, `\bmod`/`\pmod`, long arrows) → vector output.
+- [**tfm**](https://github.com/go-tex/tfm) — pure-Go TeX font metric (`.tfm`)
+  reader; scaled dimensions and `\fontdimen` values are bit-identical to TeX
+  (7816 values checked against tectonic 0.17.0).
 - [**tex**](https://github.com/go-tex/tex) — a lightweight LaTeX-subset document
   processor → semantic HTML (macro expansion + structure + math), `js/wasm`-ready.
 - [**pdfrender**](https://github.com/go-tex/pdfrender) — a `CGO=0` rasteriser for
